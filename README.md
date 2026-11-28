@@ -43,18 +43,21 @@ Os testes foram realizados em ambiente virtual isolado, utilizando uma máquina 
 
 ## 5. Procedimentos e resultados
 
-### 5.1 Reconhecimento da máquina de destino
+### 5.1 Reconhecimento de portas e serviços com Nmap
 
-Foi realizada a identificação dos serviços disponíveis no Metasploitable 2 por meio do Nmap.
+Foi realizada uma varredura direcionada ao Metasploitable 2 utilizando o Nmap, com o objetivo de identificar portas e serviços disponíveis no ambiente de testes.
 
-Comando utilizado:
+**Comando executado:**
 
 ```bash
 nmap -sV -p 21,22,80,445,139 192.168.56.102
 ```
 
-O objetivo foi identificar os serviços e suas respectivas versões para orientar as etapas seguintes da auditoria.
+A análise contemplou as portas associadas aos serviços FTP (21), SSH (22), HTTP (80) e SMB (445 e 139). A opção `-sV` foi utilizada para identificar as versões dos serviços detectados.
 
+O reconhecimento forneceu informações iniciais sobre a superfície de exposição do alvo, orientando as etapas seguintes da auditoria, especialmente as análises dos serviços de rede e compartilhamento de arquivos.
+
+O registro da atividade está disponível em `evidencias/02-reconhecimento/resultado-nmap.md`.
 ### 5.2 Enumeração SMB
 
 Foi utilizada a ferramenta enum4linux para identificar informações disponibilizadas pelo serviço SMB.
