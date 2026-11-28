@@ -107,19 +107,27 @@ A listagem posterior confirmou sua exclusão.
 
 **Conclusão:** foi identificada uma configuração inadequada de permissões no compartilhamento SMB, permitindo acesso anônimo para leitura e escrita.
 
-### 5.4 Testes de autenticação com Medusa
+### 5.4 Preparação dos testes de autenticação com Medusa
 
-A ferramenta Medusa foi utilizada para explorar, em ambiente controlado, os mecanismos de autenticação dos serviços disponíveis.
+Foi realizada a preparação da ferramenta Medusa, versão 2.3, para avaliar mecanismos de autenticação em ambiente controlado.
 
-Foram preparados arquivos de usuários e senhas para os testes.
+Foram criados arquivos de usuários e senhas para utilização nos testes, além de identificadas as opções disponíveis no módulo `web-form`, versão 2.1.
 
-Os resultados e a validação das tentativas de autenticação serão documentados conforme a conclusão dos experimentos.
+Durante a investigação do DVWA, foi identificado um formulário de autenticação que utiliza o método HTTP GET, com os campos `username` e `password`.
 
-### 5.5 Testes complementares
+Também foi identificada a mensagem retornada pela aplicação diante de uma tentativa inválida: "Username and/or password incorrect."
 
-Outros cenários previstos no desafio incluem a avaliação de mecanismos de autenticação FTP e formulários web utilizando o DVWA.
+Embora a configuração do ambiente e a preparação dos parâmetros tenham sido realizadas, a execução automatizada com Medusa não foi validada até o momento.
 
-Esses cenários poderão ser incorporados à documentação conforme a execução dos testes.
+### 5.5 Análise complementar com DVWA
+
+Foi utilizada a aplicação Damn Vulnerable Web Application (DVWA), instalada no ambiente Metasploitable 2, para investigar o comportamento de um formulário de autenticação.
+
+A análise foi realizada com o nível de segurança configurado como Low no navegador.
+
+Por meio das ferramentas de desenvolvedor do navegador e de requisições realizadas com curl, foram identificados os parâmetros do formulário, o método HTTP utilizado e a resposta apresentada pela aplicação diante de credenciais inválidas.
+
+Essa etapa permitiu compreender a estrutura de um formulário web vulnerável e preparar sua avaliação por meio de ferramentas de auditoria.
 
 ## 6. Análise dos riscos identificados
 
