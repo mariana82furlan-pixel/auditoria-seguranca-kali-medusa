@@ -154,7 +154,7 @@ Os testes realizados demonstraram como configurações inadequadas de compartilh
 
 A utilização das ferramentas Nmap, enum4linux e smbclient contribuiu para o desenvolvimento de habilidades práticas em auditoria de segurança. A utilização do Medusa complementa o estudo dos mecanismos de autenticação e dos riscos relacionados a ataques de força bruta.
 
-O projeto também reforçou a importância de documentar evidências, interpretar resultados e propor medidas preventivas para fortalecer a segurança da informação.
+O projeto também reforçou a importância de documentar evidências, interpretar resultados e propor medidas preventivas para fortalecer a segurança da informação. A preparação do Medusa e a análise do formulário DVWA permitiram aprofundar o estudo dos mecanismos de autenticação e dos riscos associados a tentativas automatizadas de acesso, evidenciando também a importância da validação técnica dos resultados obtidos.
 
 ## 9. Aviso de utilização
 
